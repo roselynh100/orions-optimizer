@@ -85,7 +85,7 @@ function App() {
   return (
     <div className="shell">
       <main id="top">
-        <h1 className="page-title">Orion Optimizer</h1>
+        <h1 className="page-title">Orion's Optimizer</h1>
 
         <section className="planner" aria-labelledby="inventory-heading" aria-busy={isOptimizing}>
           <div className="section-heading">
